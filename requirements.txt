@@ -1,0 +1,17 @@
+# Core data stack
+pyspark>=3.5
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+openpyxl
+jupyterlab
+
+# Streaming + RAG / dashboard (capstone)
+kafka-python
+langchain
+faiss-cpu
+flask
+pyngrok
